@@ -1,3 +1,4 @@
+
 function getWinnipegDateKey() {
   const formatter = new Intl.DateTimeFormat("en-CA", {
     timeZone: "America/Winnipeg",
@@ -88,8 +89,35 @@ function renderPlayerAvailability() {
     return;
   }
 
-  container.innerHTML = upcomingEntries
+  const availabilityHTML = upcomingEntries
     .map((entry) => {
+
+      // Special schedule dates
+      if (
+        entry.status === "bye" ||
+        entry.status === "no-curling"
+      ) {
+        const statusLabel =
+          entry.status === "bye"
+            ? "Bye Week"
+            : "No Curling";
+
+        return `
+          <div class="availability-item availability-special-item">
+            <div>
+              <strong>${entry.displayDate}</strong>
+
+              <div class="availability-item-details">
+                <p class="availability-special-status">
+                  ${statusLabel}
+                </p>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      // Normal player availability dates
       const lines = createAvailabilityLines(entry);
 
       if (lines.length === 0) {
@@ -107,7 +135,19 @@ function renderPlayerAvailability() {
         </div>
       `;
     })
+    .filter(Boolean)
     .join("");
+
+  if (!availabilityHTML) {
+    container.innerHTML = `
+      <div class="empty-state">
+        <p>No upcoming availability updates have been added.</p>
+      </div>
+    `;
+    return;
+  }
+
+  container.innerHTML = availabilityHTML;
 }
 
 renderPlayerAvailability();
