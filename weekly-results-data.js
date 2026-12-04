@@ -662,5 +662,78 @@ const weeklyResults = [
     ],
     notes: "Good close game."
   }
+},
+
+{
+  week: 10,
+  date: "2026-12-03",
+  displayDate: "December 3, 2026",
+  phase: "regular",
+  byeTeam: 5,
+
+  games: [
+    {
+      draw: "early",
+      sheet: 1,
+      teamA: 4,
+      teamB: 7,
+      winner: 7,
+      resultType: "win"
+    },
+
+    {
+      draw: "early",
+      sheet: 2,
+      teamA: 2,
+      teamB: 11,
+      winner: 2,
+      resultType: "win"
+    },
+
+    {
+      draw: "early",
+      sheet: 3,
+      teamA: 8,
+      teamB: 3,
+      winner: 8,
+      resultType: "win"
+    },
+
+    {
+      draw: "late",
+      sheet: 1,
+      teamA: 6,
+      teamB: 9,
+      winner: 6,
+      resultType: "win"
+    },
+
+    {
+      draw: "late",
+      sheet: 2,
+      teamA: 1,
+      teamB: 10,
+      winner: 1,
+      resultType: "win"
+    }
+  ],
+
+  teamNortham: {
+    opponent: 4,
+    result: "W",
+    teamScore: 8,
+    opponentScore: 5,
+    ends: 7,
+    draw: "early",
+    time: "7:00 PM",
+    sheet: 1,
+    rockColor: "Yellow",
+    lineup: [
+      "Jeff",
+      "Tom",
+      "Mike"
+    ],
+    notes: "Close game other than us getting 4 in the 6th end."
+  }
 }
 ];
