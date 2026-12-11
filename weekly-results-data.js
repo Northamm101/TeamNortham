@@ -735,7 +735,7 @@ const weeklyResults = [
     ],
     notes: "Close game other than us getting 4 in the 6th end."
   }
-}
+},
 
 {
   week: 11,
