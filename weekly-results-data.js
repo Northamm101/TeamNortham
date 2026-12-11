@@ -788,9 +788,7 @@ const weeklyResults = [
       teamB: 4,
       winner: 3,
       resultType: "win"
-    }
-  ],
-
-  teamNortham: null
-}  
+        }
+  ]
+}
 ];
