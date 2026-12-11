@@ -736,4 +736,61 @@ const weeklyResults = [
     notes: "Close game other than us getting 4 in the 6th end."
   }
 }
+
+{
+  week: 11,
+  date: "2026-12-10",
+  displayDate: "December 10, 2026",
+  phase: "regular",
+  byeTeam: 7,
+
+  games: [
+    {
+      draw: "early",
+      sheet: 1,
+      teamA: 9,
+      teamB: 8,
+      winner: 9,
+      resultType: "win"
+    },
+
+    {
+      draw: "early",
+      sheet: 2,
+      teamA: 5,
+      teamB: 6,
+      winner: 6,
+      resultType: "win"
+    },
+
+    {
+      draw: "early",
+      sheet: 3,
+      teamA: 1,
+      teamB: 2,
+      winner: 1,
+      resultType: "win"
+    },
+
+    {
+      draw: "late",
+      sheet: 1,
+      teamA: 11,
+      teamB: 10,
+      winner: 10,
+      resultType: "win"
+    },
+
+    {
+      draw: "late",
+      sheet: 2,
+      teamA: 3,
+      teamB: 4,
+      winner: 3,
+      resultType: "win"
+    }
+  ],
+
+  teamNortham: null
+}  
 ];
