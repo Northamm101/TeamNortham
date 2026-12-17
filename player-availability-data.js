@@ -85,9 +85,9 @@ const playerAvailability = [
   {
     date: "2026-12-17",
     displayDate: "December 17, 2026",
-    unavailable: ["Mike"],
+    unavailable: ["Dallas"],
     availableIfNeeded: [],
-    lastResort: [],
+    lastResort: ["Mike"],
     spares: []
   },
 
