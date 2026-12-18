@@ -790,5 +790,79 @@ const weeklyResults = [
       resultType: "win"
         }
   ]
+},
+  
+{
+  week: 12,
+  date: "2026-12-17",
+  displayDate: "December 17, 2026",
+  phase: "regular",
+  byeTeam: 4,
+
+  games: [
+    {
+      draw: "early",
+      sheet: 1,
+      teamA: 1,
+      teamB: 5,
+      winner: 1,
+      resultType: "win"
+    },
+
+    {
+      draw: "early",
+      sheet: 2,
+      teamA: 3,
+      teamB: 7,
+      winner: 7,
+      resultType: "win"
+    },
+
+    {
+      draw: "early",
+      sheet: 3,
+      teamA: 8,
+      teamB: 10,
+      winner: 10,
+      resultType: "win"
+    },
+
+    {
+      draw: "late",
+      sheet: 1,
+      teamA: 2,
+      teamB: 6,
+      winner: null,
+      resultType: "tie"
+    },
+
+    {
+      draw: "late",
+      sheet: 2,
+      teamA: 9,
+      teamB: 11,
+      winner: 9,
+      resultType: "win"
+    }
+  ],
+
+  teamNortham: {
+    opponent: 3,
+    result: "W",
+    teamScore: 8,
+    opponentScore: 4,
+    ends: 6,
+    draw: "early",
+    time: "7:00 PM",
+    sheet: 2,
+    rockColor: "Yellow",
+    lineup: [
+      "Jason",
+      "Jeff",
+      "Tom",
+      "Mike"
+    ],
+    notes: "Good game, Mike missed first end."
+  }
 }
 ];
